@@ -26,7 +26,7 @@ export class NdiMonitor {
 		this.#events = events
 		this.#polling = polling
 		if (!host) {
-			events.onStatus(InstanceStatus.BadConfig, 'Enter the address of the NDI Monitor computer')
+			events.onStatus(InstanceStatus.BadConfig, 'Enter the address of the Apple TV')
 			return
 		}
 		this.#base = `http://${host.includes(':') ? `[${host}]` : host}:${PORT}`
@@ -102,7 +102,8 @@ function decode(text) {
 }
 
 function describe(err) {
-	if (err.name === 'TimeoutError') return 'NDI Monitor does not answer'
-	if (err.cause?.code === 'ECONNREFUSED') return 'Connection refused. Is NDI Monitor running?'
+	if (err.name === 'TimeoutError') return 'NDI Monitor TV does not answer'
+	if (err.cause?.code === 'ECONNREFUSED')
+		return 'Connection refused. Is NDI Monitor TV running on the Apple TV? The macOS app is not supported.'
 	return err.cause?.message || err.message
 }

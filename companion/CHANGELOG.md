@@ -18,10 +18,11 @@ Requires Companion 5.1 or later. Existing buttons keep working.
 ### Changed
 
 - Moved to the current Companion module API.
+- The help and product name now say that this module is for NDI Monitor TV on Apple TV (tvOS).
 
 ### Fixed
 
-- The module keeps polling after an error, so it recovers by itself when NDI Monitor is started later or restarted.
+- The module keeps polling after an error, so it recovers by itself when NDI Monitor TV is started later or restarted.
 - Source names with characters such as & and # can be selected.
 - Changing the polling interval works right away.
 - Two connections no longer mix up their sources.

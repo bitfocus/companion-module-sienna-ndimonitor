@@ -6,7 +6,7 @@ export function getConfigFields() {
 		{
 			type: 'textinput',
 			id: 'host',
-			label: 'Address of the NDI Monitor computer',
+			label: 'Address of the Apple TV',
 			width: 8,
 			default: '192.168.75.101',
 			minLength: 1,

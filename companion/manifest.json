@@ -4,7 +4,7 @@
 	"id": "sienna-ndimonitor",
 	"name": "sienna-ndimonitor",
 	"shortname": "NDI Monitor",
-	"description": "Selects the source shown by Sienna NDI Monitor",
+	"description": "Selects the source shown by Sienna NDI Monitor TV on an Apple TV",
 	"version": "0.0.0",
 	"license": "MIT",
 	"repository": "git+https://github.com/bitfocus/companion-module-sienna-ndimonitor.git",
@@ -23,6 +23,6 @@
 	},
 	"legacyIds": [],
 	"manufacturer": "Sienna",
-	"products": ["NDI Monitor"],
-	"keywords": ["NDI", "Routing"]
+	"products": ["NDI Monitor TV (tvOS)"],
+	"keywords": ["NDI", "Routing", "Apple TV"]
 }
