@@ -1,32 +1,34 @@
 {
 	"name": "sienna-ndimonitor",
-	"version": "1.0.1",
-	"api_version": "1.0.0",
-	"keywords": [
-		"NDI",
-		"Routing"
-	],
-	"manufacturer": "Sienna",
-	"product": [
-		"NDI Monitor"
-	],
-	"shortname": "ndimonitor",
-	"description": "Companion module for Sienna NDI Monitor",
-	"main": "index.js",
+	"version": "2.0.0",
+	"main": "src/main.js",
+	"type": "module",
 	"scripts": {
-		"test": "echo \"Error: no test specified\" && exit 1"
+		"format": "prettier -w .",
+		"package": "companion-module-build",
+		"test": "node --test"
+	},
+	"author": "Joseph Adams <josephdadams@gmail.com>",
+	"license": "MIT",
+	"homepage": "https://github.com/bitfocus/companion-module-sienna-ndimonitor#readme",
+	"bugs": {
+		"url": "https://github.com/bitfocus/companion-module-sienna-ndimonitor/issues"
 	},
 	"repository": {
 		"type": "git",
 		"url": "git+https://github.com/bitfocus/companion-module-sienna-ndimonitor.git"
 	},
-	"author": "Joseph Adams <josephdadams@gmail.com>",
-	"license": "MIT",
-	"bugs": {
-		"url": "https://github.com/bitfocus/companion-module-sienna-ndimonitor/issues"
+	"engines": {
+		"node": "^26",
+		"yarn": "^4"
 	},
-	"homepage": "https://github.com/bitfocus/companion-module-sienna-ndimonitor#readme",
 	"dependencies": {
-		"xml2js": "^0.5.0"
-	}
+		"@companion-module/base": "~2.2.2"
+	},
+	"devDependencies": {
+		"@companion-module/tools": "^3.2.2",
+		"prettier": "^3.9.9"
+	},
+	"prettier": "@companion-module/tools/.prettierrc.json",
+	"packageManager": "yarn@4.18.1"
 }
